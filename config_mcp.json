@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "agip-valuacion-fiscal": {
+      "command": "C:/Ruta/Al/Proyecto/mcp-agip-valuacionfiscal/.venv/Scripts/python.exe",
+      "args": [
+        "C:/Ruta/Al/Proyecto/mcp-agip-valuacionfiscal/server.py"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  }
+}

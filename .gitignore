@@ -1,0 +1,12 @@
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.browser_profile/
+cache_vfh.db
+cache_vfh.db-journal
+cache_vfh.db-wal
+descargas/
+
